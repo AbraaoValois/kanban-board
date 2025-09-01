@@ -1,0 +1,8 @@
+<div class="column">
+  <h2>{{ status | titlecase }}</h2>
+
+  <app-task
+    *ngFor="let task of tasks"
+    [task]="task">
+  </app-task>
+</div>
